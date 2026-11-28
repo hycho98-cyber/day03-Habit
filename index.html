@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>습관 트래커</title>
+  <style>
+    /* 디자인은 3단계에서 */
+  </style>
+</head>
+<body>
+  <main>
+    <h1>습관 트래커</h1>
+
+    <!-- 오늘 완료 수 -->
+    <p id="summary">0/0 완료</p>
+
+    <!-- 습관 추가 -->
+    <form id="add-form">
+      <input id="habit-input" type="text" placeholder="새 습관 이름" aria-label="새 습관 이름">
+      <button type="submit">추가</button>
+    </form>
+
+    <!-- 습관 목록 -->
+    <ul id="habit-list">
+      <!-- 예시 한 줄: 2단계에서 지운다 -->
+      <li class="habit">
+        <span class="habit-name">물 마시기</span>
+        <label><input type="checkbox" class="today-check"> 오늘 체크</label>
+        <span class="week">
+          <button type="button" class="day">6일 전</button>
+          <button type="button" class="day">5일 전</button>
+          <button type="button" class="day">4일 전</button>
+          <button type="button" class="day">3일 전</button>
+          <button type="button" class="day">2일 전</button>
+          <button type="button" class="day">어제</button>
+          <button type="button" class="day">오늘</button>
+        </span>
+        <span class="streak">연속 0일</span>
+        <button type="button" class="delete">삭제</button>
+      </li>
+    </ul>
+  </main>
+
+  <script>
+    // 기능은 2단계에서
+    // 지금은 추가 버튼을 눌러도 페이지가 새로고침되지 않게만 막는다
+    document.getElementById('add-form').addEventListener('submit', (e) => e.preventDefault());
+  </script>
+</body>
+</html>
